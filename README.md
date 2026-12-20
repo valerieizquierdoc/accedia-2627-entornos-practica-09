@@ -1,4 +1,4 @@
-# Práctica 09
+# Práctica 09 · principal
 
 ## Qué es
 Práctica integradora de Git y GitHub.
